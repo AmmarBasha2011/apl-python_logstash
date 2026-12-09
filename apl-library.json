@@ -1,20 +1,20 @@
 {
-  "name": "python_logstash",
-  "package": "python-logstash",
-  "version": "1.0.0",
-  "title": "مكتبة python_logstash — مكتبة logstash للغة APL للغة APL",
-  "description": "مكتبة logstash للغة APL. كلمات عربية للغة APL تلف حزمة logstash.",
-  "entry": "python_logstash_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-logstash"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_logstash"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_logstash"
+ "name": "python_logstash",
+ "package": "python-logstash",
+ "version": "1.0.0",
+ "title": "مكتبة python_logstash للغة APL",
+ "description": "مكتبة logstash للغة APL. كلمات عربية للغة APL تلف حزمة logstash.",
+ "entry": "python_logstash_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-logstash"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_logstash"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_logstash"
 }
